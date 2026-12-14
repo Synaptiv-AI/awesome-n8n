@@ -135,3 +135,13 @@ _Let's build something amazing together!_ 🚀
 <div align="center">
   <sub>Built with ❤️ by Synaptiv AI</sub>
 </div>
+
+
+---
+
+## 📚 Community Template Collections
+
+Curated, freely available workflow collections from the community:
+
+- [150 Free n8n Workflow Templates](https://github.com/techwithhanis/free-n8n-workflow-templates) - 150 original, ready-to-import workflows across 23 categories (AI agents, RAG, DevOps, CRM, SEO, e-commerce, finance, IoT). MIT licensed, credential nodes left empty, with a Docker Compose setup and a CI validator that blocks committed secrets.
+- 
